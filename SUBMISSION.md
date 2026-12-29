@@ -37,7 +37,8 @@ Sixty seconds.
 
 Repository: https://github.com/SammyCodes1/lofi-gets-the-job
 
+Live page: https://sammycodes1.github.io/lofi-gets-the-job/
+
 Do these by hand before the end of the year:
-- Deploy the page to a free static host.
 - Record the demo video.
 - Fill the four-step form at https://hackathon.lofitheyeti.com with the title, the description, the repository link, and the demo video link.
