@@ -35,9 +35,9 @@ Sixty seconds.
 
 ## Checklist
 
-Do these by hand before the end of the year:
+Repository: https://github.com/SammyCodes1/lofi-gets-the-job
 
-- Push this project to a public GitHub repository.
+Do these by hand before the end of the year:
 - Deploy the page to a free static host.
 - Record the demo video.
 - Fill the four-step form at https://hackathon.lofitheyeti.com with the title, the description, the repository link, and the demo video link.
