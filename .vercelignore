@@ -1,0 +1,4 @@
+.git
+.vercel
+.env*
+move/job_quest/build

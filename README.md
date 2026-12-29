@@ -1,6 +1,6 @@
 # Lofi Gets the Job
 
-Play it at https://sammycodes1.github.io/lofi-gets-the-job/
+Play it at https://lofi-gets-the-job.vercel.app/ or https://sammycodes1.github.io/lofi-gets-the-job/
 
 Lofi the Yeti wants the head cook job at the Frosty Ladle. Chef Mochi sets three trials: gather five ingredients in the snow, chop on a beat, and cook a signature dish from memory. Pass them and the hat fits. The game can then mint a Cook Badge on Sui testnet and file the total on a shared leaderboard.
 

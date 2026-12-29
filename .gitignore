@@ -3,3 +3,9 @@ move/job_quest/build/
 *.trace
 Thumbs.db
 .DS_Store
+
+# Local Vercel link. The project id is not part of the game.
+.vercel/
+
+.vercel
+.env*

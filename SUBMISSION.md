@@ -37,7 +37,9 @@ Sixty seconds.
 
 Repository: https://github.com/SammyCodes1/lofi-gets-the-job
 
-Live page: https://sammycodes1.github.io/lofi-gets-the-job/
+Live page: https://lofi-gets-the-job.vercel.app/
+
+GitHub Pages: https://sammycodes1.github.io/lofi-gets-the-job/
 
 Do these by hand before the end of the year:
 - Record the demo video.
