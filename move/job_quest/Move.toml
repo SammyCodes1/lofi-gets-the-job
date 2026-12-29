@@ -1,0 +1,5 @@
+[package]
+name = "job_quest"
+edition = "2024"
+
+[dependencies]

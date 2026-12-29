@@ -1,0 +1,5 @@
+# Move compiler output. Sources, the lockfile, and Published.toml stay.
+move/job_quest/build/
+*.trace
+Thumbs.db
+.DS_Store

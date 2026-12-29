@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#141228" />
+  <title>Lofi Gets the Job</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23141228' width='16' height='16'/%3E%3Ccircle fill='%23f0c27a' cx='8' cy='8' r='3'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "@mysten/sui/grpc": "https://esm.sh/@mysten/sui@3.2.0/grpc?bundle",
+      "@mysten/sui/transactions": "https://esm.sh/@mysten/sui@3.2.0/transactions?bundle",
+      "@mysten/wallet-standard": "https://esm.sh/@mysten/wallet-standard@0.23.0?bundle"
+    }
+  }
+  </script>
+  <script>
+    window.addEventListener("error", (event) => {
+      window.__lofiBootError = String(event.message || event.error);
+    });
+    window.addEventListener("unhandledrejection", (event) => {
+      window.__lofiBootError = String(event.reason);
+    });
+  </script>
+</head>
+<body>
+  <canvas id="game" width="960" height="540" role="application" aria-label="Lofi Gets the Job"></canvas>
+  <p id="sideways" hidden>Turn sideways. The buttons get bigger.</p>
+  <noscript>Lofi Gets the Job needs JavaScript.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
